@@ -1,4 +1,4 @@
-## Relation ship many to many orm eloquent
+## Relation ship many to many orm **eloquent**
 
 ```
         $k = Kyniem::find(1);
