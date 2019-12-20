@@ -1,5 +1,6 @@
 
-[AIController](AIController) gọi trait [AI_trait](AI_trait)
+
+[AIController](https://github.com/vihoangson/family_laravel/blob/master/app/Http/Controllers/api/AIController.php) gọi trait [AI_trait](https://github.com/vihoangson/family_laravel/blob/master/app/Traits/AI_trait.php)
 
 Method điều khiển sisimi
 
